@@ -43,7 +43,8 @@ benweston/
 ├── assets/                       # Repository visual & static assets
 │   ├── banners/                  # Profile & repository header banners
 │   │   ├── README.md             # Banners directory documentation
-│   │   └── main-banner.png       # Primary profile header banner
+│   │   ├── main-banner.png       # Primary profile header banner
+│   │   └── sub-banner.png        # Slim full-width banner for sub-pages
 │   ├── diagrams/                 # Architecture, UML & ERD diagrams
 │   │   └── README.md             # Diagrams directory documentation
 │   ├── icons/                    # Certification badges & iconography
