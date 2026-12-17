@@ -34,17 +34,6 @@
 
 | Course | Certificate |
 | :----- | :----- |
-| [**Linux Troubleshooting Course with Real Life Examples Specialization**](https://www.coursera.org/specializations/packt-linux-troubleshooting-course-with-real-life-examples) | **QUEUED** |
-| [Advanced Linux Troubleshooting and System Recovery](https://www.coursera.org/learn/packt-advanced-linux-troubleshooting-and-system-recovery-50iib?specialization=packt-linux-troubleshooting-course-with-real-life-examples) | **QUEUED** |
-| [Intermediate Linux Troubleshooting](https://www.coursera.org/learn/packt-intermediate-linux-troubleshooting-mvrrj?specialization=packt-linux-troubleshooting-course-with-real-life-examples) | **QUEUED** |
-| [Linux Troubleshooting Fundamentals](https://www.coursera.org/learn/packt-linux-troubleshooting-fundamentals-mv91v?specialization=packt-linux-troubleshooting-course-with-real-life-examples) | **QUEUED** |
-
-</div>
-
-<div align="justify">
-
-| Course | Certificate |
-| :----- | :----- |
 | [Linux Tools for Text Processing](https://www.coursera.org/learn/linux-tools-for-text-processing) | **QUEUED** |
 | [Linux Shell Scripting - Advanced](https://www.coursera.org/learn/packt-linux-shell-scripting-advanced-wfinl) | **QUEUED** |
 | [Learn Bash Shell Scripting for Automation](https://www.coursera.org/learn/packt-learn-bash-shell-scripting-for-automation-s2ztr) | **QUEUED** |
