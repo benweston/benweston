@@ -6,8 +6,9 @@
 
 <div align="justify">
 
-[**01 Google Cloud**](https://github.com/benweston/benweston/blob/main/courses/google-cloud.md#coursera)   
-[**02 Terraform**](https://github.com/benweston/benweston/blob/main/courses/terraform.md#coursera)   
-[**03 Linux**](https://github.com/benweston/benweston/blob/main/courses/linux.md#coursera)   
+[**01 Machine Learning**](https://github.com/benweston/benweston/blob/main/courses/01-machine-learning.md)   
+[**02 Python**](https://github.com/benweston/benweston/blob/main/courses/02-python.md)   
+[**03 Mathematics**](https://github.com/benweston/benweston/blob/main/courses/03-mathematics.md)   
+[**04 Bash & Shell Programming**](https://github.com/benweston/benweston/blob/main/courses/04-bash-and-shell-programming.md)   
 
 </div>
