@@ -33,11 +33,3 @@ _Comming Soon..._
 _Comming Soon..._
 
 </div>
-
-### Google Skills
-
-<div align="justify">
-
-_Comming Soon..._
-
-</div>
