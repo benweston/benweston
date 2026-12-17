@@ -8,6 +8,17 @@
 
 | Course | Certificate |
 | :----- | :----- |
+| [**Linux Bash Scripting & Shell Programming Specialization**](https://www.coursera.org/specializations/linux-bash-scripting-shell-programming) | **QUEUED** |
+| [Bash Shell Scripting: Automate, Process & Analyze](https://www.coursera.org/learn/bash-shell-scripting-automate-process-analyze?specialization=linux-bash-scripting-shell-programming) | **QUEUED** |
+| [Linux Shell Scripting: Build, Automate & Troubleshoot](https://www.coursera.org/learn/linux-shell-scripting-build-automate-troubleshoot?specialization=linux-bash-scripting-shell-programming) | **QUEUED** |
+| [Linux Bash Scripting: Automate, Control & Design](https://www.coursera.org/learn/linux-bash-scripting-automate-control-design?specialization=linux-bash-scripting-shell-programming) | **QUEUED** |
+
+</div>
+
+<div align="justify">
+
+| Course | Certificate |
+| :----- | :----- |
 | [**Unix and Linux Command Line Mastery Specialization**](https://www.coursera.org/specializations/unix-linux-command-line-mastery) | **QUEUED** |
 | [Command Mastery and Unix Help Tools](https://www.coursera.org/learn/command-mastery-and-unix-help-tools?specialization=unix-linux-command-line-mastery) | **QUEUED** |
 | [Shell Programming Essentials](https://www.coursera.org/learn/shell-programming-essentials?specialization=unix-linux-command-line-mastery) | **QUEUED** |
