@@ -1,35 +1,14 @@
 <a href="https://github.com/benweston">
-    <img src="./assets/banners/main-banner.png" alt="Ben Weston — Cloud & Software Engineering" width="1100" height="150" loading="lazy" />
+    <img src="./assets/banners/main-banner.png" alt="Ben Weston - Shell & Python · ML & Local AI Compute · Frontier Agentic AI" width="1100" height="217" loading="lazy" />
 </a>
 
 # Ben Weston
 
 <div align="justify">
 
-> Cloud Engineer for [Springer Nature](https://www.linkedin.com/company/springernature/).    
+> An engineer focused on the full stack of modern AI development: from mastering shell and Python as core enabling skills, to building machine learning and mathematical foundations, to local GPU compute and frontier agentic engineering.   
 
 </div>
-
-## Certifications
-
-<div align="left">
-    <p align="left">
-        <a href="https://www.credly.com/badges/22bccbcc-ac8d-4aeb-8d26-5c92ffa414ff/public_url">
-            <img src="https://github.com/benweston/benweston/blob/main/assets/icons/linux-essentials.png" width="109.563253" height="104.143162" alt="Linux Essentials Icon" />
-        </a>
-        <a href="https://www.credly.com/badges/a8eeb3a2-7db9-4d67-ba0d-3094fdec72fb/public_url">
-            <img src="https://github.com/benweston/benweston/blob/main/assets/icons/terraform-associate-003.png" width="104.143162" height="104.143162" alt="Terraform Associate Icon" />
-        </a>
-        <a href="https://www.credly.com/badges/1fdddfeb-94d9-4f3e-8345-6ff18388631d/public_url">
-            <img src="https://github.com/benweston/benweston/blob/main/assets/icons/cloud-digital-leader.png" width="104.143162" height="104.143162" alt="Cloud Digital Leader Icon" />
-        </a>
-        &nbsp;
-        <a href="https://www.credly.com/badges/e9911f84-a114-4301-bf46-30e594290c5d/public_url">
-            <img src="https://github.com/benweston/benweston/blob/main/assets/icons/associate-cloud-engineer.png" width="104.143162" height="104.143162" alt="Associate Cloud Engineer Icon" />
-        </a>
-    </p>
-</div>
-
 
 ## Courses
 
@@ -41,13 +20,12 @@
     </p>
 </div>
 
-## License
+## Licence
 
 <div align="justify">
 
-The benweston repository contents are provided under the [MIT License](https://github.com/benweston/benweston/blob/main/LICENSE).   
-Digital badges are used in accordance with the guidelines and policies for [LPI](https://www.lpi.org/logos), [HashiCorp](https://www.hashicorp.com/certification), and [Google Cloud](https://cloud.google.com/certification/terms).   
-Banner image taken from photo by [Spiderplay](https://www.istockphoto.com/portfolio/Spiderplay) on [iStock](https://www.istockphoto.com/photo/defocused-computer-servers-gm2051589970-563336239?clarity=false) and is licensed separately under iStock's [standard license](https://www.istockphoto.com/help/licenses).   
-Vector icon by <a href="https://www.svgrepo.com" target="_blank">SVG Repo</a>.   
+The `benweston` repository content and documentation are open source and provided under the [MIT License](https://github.com/benweston/benweston/blob/main/LICENSE), excluding binary media in `assets/` and third-party media noted below, which remain subject to their respective copyright and licence terms.   
+Banner image taken from a photo by [Risto Kokkonen](https://unsplash.com/@risto_kokkonen) on [Unsplash](https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-pattern-on-it-FT4hPjqk24s) and is licensed separately under the [Unsplash License](https://unsplash.com/license).   
+Vector icon by [SVG Repo](https://www.svgrepo.com).   
 
 </div>

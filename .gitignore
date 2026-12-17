@@ -1,172 +1,131 @@
-# Created by https://www.toptal.com/developers/gitignore/api/ssh,vim,zsh,macos,dotenv,sublimetext,terraform
-# Edit at https://www.toptal.com/developers/gitignore?templates=ssh,vim,zsh,macos,dotenv,sublimetext,terraform
+# ==============================================================================
+# Git Ignore Rules: benweston
+# Standards: Linux / POSIX, Sublime Text, Direnv & Local Secrets
+# ==============================================================================
 
-### dotenv ###
+# ------------------------------------------------------------------------------
+# 1. Secrets, Credentials & Local Environment
+# ------------------------------------------------------------------------------
+# Environment configuration & Direnv
+.direnv/
+.envrc
 .env
+.env.*
+.env*.local
+*.env
+*.env.*
+env-variables.txt
 
-### macOS ###
-# General
-.DS_Store
-.AppleDouble
-.LSOverride
+# Preserve public environment templates and examples
+!.env.example
+!.env.*.example
+!.envrc.example
 
-# Icon must end with two \r
-Icon
-
-
-# Thumbnails
-._*
-
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-
-### macOS Patch ###
-# iCloud generated files
-*.icloud
-
-### SSH ###
+# SSH keys, configs & identity stores
 **/.ssh/id_*
 **/.ssh/*_id_*
 **/.ssh/known_hosts
+**/.ssh/config
+id_rsa*
+id_ecdsa*
+id_ed25519*
 
-### SublimeText ###
-# Cache files for Sublime Text
-*.tmlanguage.cache
-*.tmPreferences.cache
-*.stTheme.cache
+# Certificates, private keys & cryptographic keystores
+*.pem
+*.key
+*.pkcs8
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.pub
 
-# Workspace files are user-specific
+# GPG & Secret Keyrings
+secring.*
+*.gpg
+*.asc
+
+# Cloud & API credential files
+*credentials*.json
+*service-account*.json
+*-key.json
+client_secret*.json
+
+# ------------------------------------------------------------------------------
+# 2. Editor & IDE (Sublime Text)
+# ------------------------------------------------------------------------------
+# User workspace states (cursor locations, layout, active tabs)
 *.sublime-workspace
 
-# Project files should be checked into the repository, unless a significant
-# proportion of contributors will probably not be using Sublime Text
-# *.sublime-project
+# Project configuration (comment out if sharing project config)
+*.sublime-project
 
-# SFTP configuration file
-sftp-config.json
-sftp-config-alt*.json
-
-# Package control specific files
+# Package Control runtime artefacts & certificate bundles
 Package Control.last-run
 Package Control.ca-list
 Package Control.ca-bundle
 Package Control.system-ca-bundle
-Package Control.cache/
-Package Control.ca-certs/
 Package Control.merged-ca-bundle
 Package Control.user-ca-bundle
+Package Control.cache/
+Package Control.ca-certs/
 oscrypto-ca-bundle.crt
+
+# Sublime cache, session data & sensitive plugin settings
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.cache
 bh_unicode_properties.cache
-
-# Sublime-github package stores a github token in this file
-# https://packagecontrol.io/packages/sublime-github
 GitHub.sublime-settings
+sftp-config.json
+sftp-config-alt*.json
 
-### Terraform ###
-# Local .terraform directories
-**/.terraform/*
-
-# .tfstate files
-*.tfstate
-*.tfstate.*
-
-# Crash log files
-crash.log
-crash.*.log
-
-# Exclude all .tfvars files, which are likely to contain sensitive data, such as
-# password, private keys, and other secrets. These should not be part of version
-# control as they are data points which are potentially sensitive and subject
-# to change depending on the environment.
-*.tfvars
-*.tfvars.json
-
-# Ignore override files as they are usually used to override resources locally and so
-# are not checked in
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
-
-# Include override files you do wish to add to version control using negated pattern
-# !example_override.tf
-
-# Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
-# example: *tfplan*
-*tfplan*
-
-# Ignore CLI configuration files
-.terraformrc
-terraform.rc
-
-### Vim ###
-# Swap
-[._]*.s[a-v][a-z]
-!*.svg  # comment out if you don't need vector files
-[._]*.sw[a-p]
-[._]s[a-rt-v][a-z]
-[._]ss[a-gi-z]
-[._]sw[a-p]
-
-# Session
-Session.vim
-Sessionx.vim
-
-# Temporary
-.netrwhist
+# ------------------------------------------------------------------------------
+# 3. Operating System & Filesystem (Linux / POSIX)
+# ------------------------------------------------------------------------------
+# Editor recovery, lock files, backups & auto-saves
 *~
-# Auto-generated tag files
-tags
-# Persistent undo
-[._]*.un~
+*.swp
+*.swo
+*.bak
+*.orig
+.#*
+\#*#
 
-### Zsh ###
-# Zsh compiled script + zrecompile backup
-*.zwc
-*.zwc.old
+# Network & filesystem artefacts
+.fuse_hidden*
+.nfs*
 
-# Zsh completion-optimization dumpfile
-*zcompdump*
+# Desktop environment metadata, thumbnails & trash
+.directory
+.Trash-*
+.thumbnails/
 
-# Zsh history
-.zsh_history
+# Process dumps
+core
+core.*
+vgcore.*
 
-# Zsh sessions
-.zsh_sessions
+# ------------------------------------------------------------------------------
+# 4. Local Runtime, Logs & Ephemeral Scratch
+# ------------------------------------------------------------------------------
+# Anchored ephemeral root directories (prevents matching nested source folders)
+/tmp/
+/temp/
+/scratch/
 
-# Zsh zcalc history
-.zcalc_history
+# Runtime & log artefacts
+*.log
+*.tmp
+*.out
+*.pid
+*.seed
+*.retry
 
-# A popular plugin manager's files
-._zinit
-.zinit_lstupd
-
-# zdharma/zshelldoc tool's files
-zsdoc/data
-
-# robbyrussell/oh-my-zsh/plugins/per-directory-history plugin's files
-# (when set-up to store the history in the local directory)
-.directory_history
-
-# MichaelAquilina/zsh-autoswitch-virtualenv plugin's files
-# (for Zsh plugins using Python)
-.venv
-
-# Zunit tests' output
-/tests/_output/*
-!/tests/_output/.gitkeep
-
-# End of https://www.toptal.com/developers/gitignore/api/ssh,vim,zsh,macos,dotenv,sublimetext,terraform
+# ------------------------------------------------------------------------------
+# 5. Additional IDEs
+# ------------------------------------------------------------------------------
+.vscode/
+.idea/
