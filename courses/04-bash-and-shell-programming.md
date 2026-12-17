@@ -30,25 +30,6 @@
 
 </div>
 
-<div align="justify">
-
-| Course | Certificate |
-| :----- | :----- |
-| [Linux Tools for Text Processing](https://www.coursera.org/learn/linux-tools-for-text-processing) | **QUEUED** |
-| [Linux Shell Scripting - Advanced](https://www.coursera.org/learn/packt-linux-shell-scripting-advanced-wfinl) | **QUEUED** |
-| [Learn Bash Shell Scripting for Automation](https://www.coursera.org/learn/packt-learn-bash-shell-scripting-for-automation-s2ztr) | **QUEUED** |
-| [Jq Command Tutorials for Bash Shell Scripting](https://www.coursera.org/learn/packt-jq-command-tutorials-for-bash-shell-scripting-np47k) | **QUEUED** |
-| [Linux Bash Shell Scripting with Real-Life Examples](https://www.coursera.org/learn/packt-a-complete-course-on-linux-bash-shell-scripting-with-real-life-examp-icxwt) | **QUEUED** |
-| [Mastering Linux Command Line](https://www.coursera.org/learn/packt-mastering-linux-command-line-lvkfq) | **QUEUED** |
-| [Linux Commands & Shell Scripting](https://www.coursera.org/learn/linux-commands-and-shell-scripting-bits) | **QUEUED** |
-| [Shell Programming Essentials](https://www.coursera.org/learn/shell-programming-essentials) | **QUEUED** |
-| [Practical Linux Command Line 2.0](https://www.coursera.org/learn/packt-practical-linux-command-line-2-0-4gmnv) | **QUEUED** |
-| [Linux Command Line](https://www.coursera.org/learn/packt-linux-command-line-vtpsr) | **QUEUED** |
-| [Linux Command Line for Beginners](https://www.coursera.org/learn/packt-linux-command-line-for-beginners-mmodv) | **QUEUED** |
-| [Getting Technical with the Terminal](https://www.coursera.org/learn/packt-getting-technical-with-the-terminal-tpz6t) | **QUEUED** |
-
-</div>
-
 ### QA
 
 <div align="justify">
@@ -71,7 +52,6 @@
 | [Mastering Bash and Z Shell Scripting Syntax](https://www.pluralsight.com/courses/mastering-bash-z-shell-scripting-syntax) | **QUEUED** |
 | [Network Monitoring and Analysis with Bash](https://www.pluralsight.com/courses/bash-network-monitoring-analysis) | **QUEUED** |
 | [Scripting for Security with Bash](https://www.pluralsight.com/courses/bash-security-scripting) | **QUEUED** |
-| [The System Administrator’s Guide to Bash Scripting - NEW 2020](https://www.pluralsight.com/courses/the-system-administrators-guide-to-bash-scripting-new-2020) | **QUEUED** |
 | [Creating Shell Scripts in Enterprise Linux](https://www.pluralsight.com/courses/creating-shell-scripts-enterprise-linux) | **QUEUED** |
 | [Operationalizing Bash and Z Shell Scripts](https://www.pluralsight.com/courses/operationalizing-bash-z-shell-scripts) | **QUEUED** |
 | [Scan Web Applications with Bash](https://www.pluralsight.com/courses/bash-scan-web-applications) | **QUEUED** |
